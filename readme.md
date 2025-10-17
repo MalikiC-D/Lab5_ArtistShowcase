@@ -33,4 +33,5 @@ It uses **semantic HTML**, **advanced CSS**, and includes **Spotify embeds**, an
 
 ---
 
-## 🧱 File Structure
+## 🌐 Live Preview
+**View the site here:** [https://MalikiC-D.github.io/Lab5_ArtistShowcase/](https://MalikiC-D.github.io/Lab5_ArtistShowcase/)
