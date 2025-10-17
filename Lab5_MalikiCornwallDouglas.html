@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OnlySnix Spotlight — Artist Showcase</title>
+  <meta name="description"
+    content="OnlySnix Spotlight – Artist showcase featuring Bruno Mars, Drake, and Ne-Yo with Spotify embeds and modern design.">
+  <meta name="author" content="Maliki Cornwall-Douglas">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Roboto+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./Lab5_MalikiCornwallDouglas.css" />
+
+</head>
+
+<body>
+  <!-- Fixed header (position: fixed) -->
+  <header class="site-header">
+    <nav class="topnav" aria-label="Main">
+      <a class="brand" href="#home">OnlySnix Spotlight</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-menu">☰</button>
+      <ul id="primary-menu" class="menu">
+        <li><a href="#artists">Artists</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- Hero with relative/absolute badge -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-inner">
+        <h1>New sounds.<span class="accent"> Real stories.</span></h1>
+        <p>Discover the voices shaping today's music landscape.</p>
+        <a class="btn" href="#artists">Meet the Artists</a>
+        <span class="badge">Showcase</span>
+      </div>
+    </section>
+
+
+    <section id="artists" class="section">
+      <header class="section-head">
+        <h2>Featured Artists</h2>
+        <p>Spotlight on creators shaping the sound.</p>
+      </header>
+
+      <div class="card-grid">
+        <!-- Bruno Mars -->
+        <article class="card">
+          <img src="./assets/bruno.jpg" alt="Bruno Mars wearing a patterned suit and sunglasses." loading="lazy" />
+          <div class="card-body">
+            <h3>Bruno Mars</h3>
+            <p>Genre-blending showman fusing retro soul, funk, and pop with modern polish.<br>Silky vocals, tight
+              grooves, stadium energy.</p>
+            <p class="quote">“Silk-smooth hooks with retro shine.”</p>
+            <div class="tags"><span>R&B</span><span>Funk</span><span>Pop</span></div>
+            <div class="actions">
+              <div class="embed">
+                <iframe style="border-radius:12px"
+                  src="https://open.spotify.com/embed/track/0kN8xEmgMW9mh7UmDYHlJP?utm_source=generator" width="100%"
+                  height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media"
+                  loading="lazy"></iframe>
+              </div>
+              <a class="btn ghost" href="https://www.instagram.com/brunomars" target="_blank"
+                rel="noopener">Instagram</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Drake -->
+        <article class="card">
+          <img src="./assets/drake.jpg" alt="Drake in profile with braids." loading="lazy" />
+          <div class="card-body">
+            <h3>Drake</h3>
+            <p>Toronto-born hitmaker blending rap and R&amp;B with melodic hooks.<br>Confessional bars over moody,
+              immersive production.</p>
+            <p class="quote">“Melodic bars over midnight moods.”</p>
+            <div class="tags"><span>Hip-Hop</span><span>R&B</span><span>Pop</span></div>
+            <div class="actions">
+              <div class="embed">
+                <iframe style="border-radius:12px"
+                  src="https://open.spotify.com/embed/track/2u9S9JJ6hTZS3Vf22HOZKg?utm_source=generator" width="100%"
+                  height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media"
+                  loading="lazy"></iframe>
+              </div>
+              <a class="btn ghost" href="https://www.instagram.com/champagnepapi" target="_blank"
+                rel="noopener">Instagram</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ne-Yo -->
+        <article class="card">
+          <img src="./assets/neyo.jpg" alt="Ne-Yo wearing a brimmed hat and suit." loading="lazy" />
+          <div class="card-body">
+            <h3>Ne‑Yo</h3>
+            <p>R&amp;B vocalist and songwriter known for smooth falsetto and polished pen.<br>Wrote chart-toppers for
+              himself and other stars.</p>
+            <div class="tags"><span>R&B</span><span>Pop</span><span>Soul</span></div>
+            <div class="actions">
+              <div class="embed">
+                <iframe style="border-radius:12px"
+                  src="https://open.spotify.com/embed/track/03ZtlmARAMWhAgZSIs6Fes?utm_source=generator" width="100%"
+                  height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media"
+                  loading="lazy"></iframe>
+              </div>
+              <a class="btn ghost" href="https://www.instagram.com/neyo" target="_blank" rel="noopener">Instagram</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="about" class="section">
+      <header class="section-head">
+        <h2>About</h2>
+        <p>A curated collection of artists spanning R&amp;B, hip‑hop, funk, and pop.</p>
+      </header>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> OnlySnix Spotlight • Designed by Maliki • <a href="#artists">Artists</a> • <a
+        href="#about">About</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script>
+    // Mobile menu toggle (accessible)
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (toggle && menu) {
+      toggle.addEventListener('click', () => {
+        const open = menu.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  </script>
+</body>
+
+</html>
